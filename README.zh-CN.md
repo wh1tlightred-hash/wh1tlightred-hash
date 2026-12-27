@@ -21,10 +21,10 @@
 ## 贡献记录
 
 <p align="center">
-  <a href="https://github.com/wh1tlightred-hash#contribution-activity"><img src="https://ghchart.rshah.org/58a6ff/wh1tlightred-hash" width="96%" alt="LightRed 的 GitHub 贡献日历"></a>
+  <a href="https://github.com/wh1tlightred-hash#contribution-activity"><img src="./assets/contribution-signal.svg" width="96%" alt="LightRed 的 GitHub 贡献日历"></a>
 </p>
 
-<p align="center"><sub>滚动贡献日历 · <a href="https://github.com/wh1tlightred-hash#contribution-activity">GitHub 贡献记录</a> · <a href="https://github.com/wh1tlightred-hash?tab=repositories">全部仓库</a></sub></p>
+<p align="center"><sub>动态公开贡献日历 · 每日更新 · <a href="https://github.com/wh1tlightred-hash#contribution-activity">GitHub 贡献记录</a> · <a href="https://github.com/wh1tlightred-hash?tab=repositories">全部仓库</a></sub></p>
 
 ---
 
