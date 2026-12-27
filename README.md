@@ -21,10 +21,10 @@ I like turning an idea into something useful, expressive, and worth iterating on
 ## Contribution activity
 
 <p align="center">
-  <a href="https://github.com/wh1tlightred-hash#contribution-activity"><img src="https://ghchart.rshah.org/58a6ff/wh1tlightred-hash" width="96%" alt="LightRed's GitHub contribution calendar"></a>
+  <a href="https://github.com/wh1tlightred-hash#contribution-activity"><img src="./assets/contribution-signal.svg" width="96%" alt="LightRed's GitHub contribution calendar"></a>
 </p>
 
-<p align="center"><sub>Rolling activity calendar · <a href="https://github.com/wh1tlightred-hash#contribution-activity">GitHub contribution history</a> · <a href="https://github.com/wh1tlightred-hash?tab=repositories">All repositories</a></sub></p>
+<p align="center"><sub>Animated public contribution calendar · updated daily · <a href="https://github.com/wh1tlightred-hash#contribution-activity">GitHub contribution history</a> · <a href="https://github.com/wh1tlightred-hash?tab=repositories">All repositories</a></sub></p>
 
 ---
 
